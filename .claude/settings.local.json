@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3.13 -m venv /tmp/visentix_venv)",
+      "Bash(/tmp/visentix_venv/bin/pip install:*)",
+      "Bash(curl -s http://localhost:11434/api/version)",
+      "Bash(cd /Users/zuhairhussain/Desktop/v2\\\\\\(visentix\\\\\\))",
+      "Bash(.venv/bin/pip install:*)",
+      "Bash(.venv/bin/python scripts/compute_profiles.py --dry-run)"
+    ]
+  }
+}
